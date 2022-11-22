@@ -28,3 +28,6 @@ En esta Actividad también se guarda en un ViewModel con su correspondiente obse
 ### 2.3.- Transportar Planta:
 Durante esta actividad, tras haber seleccionado una de las ciudades y tras que el usuario desee conocer la recomendación de transportar la planta a esa ciudad marcada, se invocará a un servicio en la que se lleva a cabo una Tarea Asíncrona (AsynTask) donde se recogen los datos de la api Open Weather de esa ciudad.
 Tras conocer los datos de humedad y temperatura y en función de eso valores de esa ciudad nuestra aplicación nos dará una recomendación.
+
+
+
